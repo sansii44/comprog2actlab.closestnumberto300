@@ -1,0 +1,28 @@
+def find_closest_number_to_300():
+    # Get user inputs
+    print("Find the closest number to 300")
+    num_a = int(input("Enter your first number: "))
+    num_b = int(input("Enter your second number: "))
+    num_c = int(input("Enter your third number: "))
+    
+    # Calculate distance from 300 for each number
+    dist_a = abs(num_a - 300)
+    dist_b = abs(num_b - 300)
+    dist_c = abs(num_c - 300)
+    
+    # Find the smallest distance (closest to 300)
+    if dist_a <= dist_b and dist_a <= dist_c:
+        closest = num_a
+        letter = "A"
+    elif dist_b <= dist_a and dist_b <= dist_c:
+        closest = num_b
+        letter = "B"
+    else:
+        closest = num_c
+        letter = "C"
+    
+    # Display result
+    print(f"Letter {letter} ({closest}) is the closest number to 300")
+
+# Call the function
+find_closest_number_to_300()
